@@ -1,5 +1,8 @@
 Aqui você encontra os conteúdos teóricos e referências da disciplina de **Laboratório de Áudio**.
 
-#### Contatos do professor
+### Aulas
 
-**Enric Llagostera** | [email](mailto:enricllagostera@gmail.com) | [facebook](http://www.facebook.com/enricllagostera)
+### [[Referências]]
+
+---
+**Prof. Enric Llagostera** | [email](mailto:enricllagostera@gmail.com) | [facebook](http://www.facebook.com/enricllagostera)
