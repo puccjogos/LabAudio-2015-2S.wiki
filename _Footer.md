@@ -1,4 +1,4 @@
-#### Entregas? Dúvidas?
+### Entregas? Dúvidas?
 
 Por favor, entre em contato por email ou facebook. Entregas de trabalhos e exercícios serão aceitas unicamente por *email*. Lembre-se de colocar *LabAudio* no assunto de seu email.
 
