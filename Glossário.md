@@ -1,0 +1,7 @@
+- **Stem** -> Grupos (às vezes faixas) de instrumentos / sons relacionados em uma mixagem.
+- **Master** ->
+- **VSTs** ->
+- **MIDI** ->
+- **Wav** -> Arquivo de som digital sem compressão.
+- **MP3** ->  Arquivo de som digital com compressão.
+- **Soundscape** -> Uma "paisagem sonora" que cria uma atmosfera específica, utilizando tanto elementos musicais quanto de efeitos sonoros variados.
