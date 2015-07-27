@@ -2,6 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ### Aulas
 
-### [[Referências]]
+### [[Ferramentas]]
 
 ### [[Glossário]]
+
+### [[Referências]]

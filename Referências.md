@@ -1,5 +1,9 @@
 Bibliografia, links e outros materiais de referência.
 
+### Artigos
+
+- [Criação de sons em *No Man's Sky* [EN]](http://www.newyorker.com/tech/elements/what-a-dragons-mating-scream-sounds-like)
+
 ### Livros
 
 #### Na biblioteca da PUCC
@@ -19,16 +23,12 @@ Bibliografia, links e outros materiais de referência.
 - RICHARD STEVENS, D. R. **The Game Audio Tutorial: A Practical Guide to Sound and Music for Interactive Games.** 1. ed. [s.l.] Elsevier, 2011. 
 - SWEET, M. **Writing Interactive Music for Video Games: A Composer’s Guide.** 1 edition ed. Upper Saddle River, NJ: Addison-Wesley Professional, 2014.
 
-### Artigos
+### Podcasts
 
-- [Criação de sons em *No Man's Sky* [EN]](http://www.newyorker.com/tech/elements/what-a-dragons-mating-scream-sounds-like)
+- [Game Audio Drops [PT]](https://soundcloud.com/gameaudioacademy) -> Série de podcasts sobre o trabalho de um profissional de áudio para jogos.
 
 ### Vídeos
 
 - [Game Audio Academy [PT]](http://www.gameaudioacademy.com/) -> Vídeos discutindo técnicas e boas práticas diversas relacionadas com design de som. 
 - [Apresentação sobre *FEZ* [EN]](http://www.gdcvault.com/play/1015731/Cubes-All-the-Way-Down)
 - [Efeitos sonoros retrô em *Odallus* [PT]](http://www.gameaudioacademy.com/carreira-e-introduo/?offset=1423044929070)
-
-### Podcasts
-
-- [Game Audio Drops [PT]](https://soundcloud.com/gameaudioacademy) -> Série de podcasts sobre o trabalho de um profissional de áudio para jogos.
