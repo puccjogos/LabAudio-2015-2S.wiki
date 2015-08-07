@@ -2,8 +2,4 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ### Aulas
 
-### [[Ferramentas]]
-
-### [[Glossário]]
-
-### [[Referências]]
+#### 05/08 - [[A01 Introdução à produção sonora]]
