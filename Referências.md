@@ -21,11 +21,11 @@ Bibliografia, links e outros materiais de referência.
 - CHILDS, G. W. **Creating music and sound for games.** 1. ed. [s.l.] Thomson Course Technology, 2007. 
 - CLARK, R. **Mixing, Recording, and Producing Techniques of the Pros: Insights on Recording Audio for Music, Video, Film, and Games.** [s.l.] Cengage Learning PTR, 2010. v. 1
 - COLLINS, K. **From Pac-Man to Pop Music.** [s.l.] Ashgate, 2008a. v. 1
+- COLUMBIA. **Music and Computers: A Theoretical and Historical Approach.** Disponível em: <http://music.columbia.edu/cmc/MusicAndComputers/>
 - HOROWITZ, S.; LOONEY, S. **The Essential Guide to Game Audio: The Theory and Practice of Sound for Games.** 1 ed. New York: Focal Press, 2014.
 - JORDAN, B. L. **Songwriters Playground: Innovative Exercises in Creative Songwriting.** [s.l.] BookSurge Publishing, 2008. v. 1
 - RICHARD STEVENS, D. R. **The Game Audio Tutorial: A Practical Guide to Sound and Music for Interactive Games.** 1. ed. [s.l.] Elsevier, 2011. 
 - SWEET, M. **Writing Interactive Music for Video Games: A Composer’s Guide.** 1 edition ed. Upper Saddle River, NJ: Addison-Wesley Professional, 2014.
-- COLUMBIA. **Music and Computers: A Theoretical and Historical Approach.** Disponível em: <http://music.columbia.edu/cmc/MusicAndComputers/>
 
 ### Podcasts
 
