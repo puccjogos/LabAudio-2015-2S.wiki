@@ -25,6 +25,7 @@ Bibliografia, links e outros materiais de referência.
 - JORDAN, B. L. **Songwriters Playground: Innovative Exercises in Creative Songwriting.** [s.l.] BookSurge Publishing, 2008. v. 1
 - RICHARD STEVENS, D. R. **The Game Audio Tutorial: A Practical Guide to Sound and Music for Interactive Games.** 1. ed. [s.l.] Elsevier, 2011. 
 - SWEET, M. **Writing Interactive Music for Video Games: A Composer’s Guide.** 1 edition ed. Upper Saddle River, NJ: Addison-Wesley Professional, 2014.
+- COLUMBIA. **Music and Computers: A Theoretical and Historical Approach.** Disponível em: <http://music.columbia.edu/cmc/MusicAndComputers/>
 
 ### Podcasts
 
