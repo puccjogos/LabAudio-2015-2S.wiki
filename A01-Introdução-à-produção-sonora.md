@@ -4,19 +4,23 @@ Aula ministrada dia 07/08/2015.
 
 ### O que é produção sonora?
 
-Música (e som no geral), historicamente, são artes performáticas, presenciais. Com o surgimento de técnicas de registro e reprodução de performances, a forma de se relacionar com a música mudou, tanto do ponto de vista de artistas quanto dos ouvintes / consumidores.
+Música (e som no geral), historicamente, são artes performáticas, presenciais. Com o surgimento de técnicas de registro e reprodução de performances, a forma de se relacionar com a música mudou, tanto do ponto de vista de artistas quanto dos ouvintes / consumidores. Para mais detalhes, vale olhar a [Wikipédia](https://pt.wikipedia.org/wiki/Grava%C3%A7%C3%A3o_e_reprodu%C3%A7%C3%A3o_sonora).
 
 ![Fonógrafo](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/fonoografo.jpg)
 
 As tecnologias de gravação e reprodução mudaram muito desde seu surgimento, mas mantém algumas semelhanças estruturais. Os sons que same de uma fonte emissora passam por um dispositivo de captação (um microfone) que transforma as vibrações do ar em impulsos elétricos. Esse impulcos são então codificados e armazenados em algum tipo de mídia, seja ela analógica, magnética ou digital.
 
+**Produção sonora** é o conjunto de técnicas e práticas envolvidas nesse processo de registro de som, seja ele musical ou não. Ela envolve o uso de equipamentos especializados, criatividade em conseguir efeitos finais desejados, planejamento cuidadoso e colaboração com artistas.
+
 ### Áreas de atuação
 
-#### Efeitos sonoros
+De forma simplificada, o técnico de produção sonora tem diversas áreas de atuaçao. Qualquer mídia que envolve áudio pode se beneficiar do trabalho de um técnico. Para nosso estudo, vamos focar em áreas criativas e expressivos mais comuns no desenvolvimento de jogos.
 
-#### Música
+1. **Efeitos sonoros:** sons usados para criar ambientação ou representar os sons decorrentes de algum processo. Envolve tanto a captação de som com microfones quanto a criação de sons sintéticos. Exemplo: som quando um personagem pula, explosão, passos.
 
-#### Diálogo
+1. **Música:** seja linear, adaptiva. Pode ser mais convencional ou experimental. Envolve tanto a captação de instrumentos e vozes quanto o uso de instrumentos sintéticos.
+
+1. **Diálogo:** usado principalmente para dublagem de personagens.
 
 ### O que é som de jogos?
 

@@ -3,6 +3,8 @@ Bibliografia, links e outros materiais de referência.
 ### Artigos
 
 - [Criação de sons em *No Man's Sky* [EN]](http://www.newyorker.com/tech/elements/what-a-dragons-mating-scream-sounds-like)
+- Wiki: [Gravação e captação sonora [PT]](https://pt.wikipedia.org/wiki/Grava%C3%A7%C3%A3o_e_reprodu%C3%A7%C3%A3o_sonora)
+
 
 ### Livros
 
@@ -15,6 +17,7 @@ Bibliografia, links e outros materiais de referência.
  
 #### Outros
 
+- BERNARDO MARQUEZ ALVES. **O Universo Profissioal das Etapas da Produção Sonora Cinematográfica.** Disponível em: <https://pt.scribd.com/doc/47739583/O-Universo-Profissioal-das-Etapas-da-Producao-Sonora-Cinematografica-Bernardo-Marquez-Alves>. Acesso em: 7 ago. 2015. 
 - CHILDS, G. W. **Creating music and sound for games.** 1. ed. [s.l.] Thomson Course Technology, 2007. 
 - CLARK, R. **Mixing, Recording, and Producing Techniques of the Pros: Insights on Recording Audio for Music, Video, Film, and Games.** [s.l.] Cengage Learning PTR, 2010. v. 1
 - COLLINS, K. **From Pac-Man to Pop Music.** [s.l.] Ashgate, 2008a. v. 1
