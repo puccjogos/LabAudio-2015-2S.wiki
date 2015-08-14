@@ -2,6 +2,6 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ## Aulas
 
-### 14/08 - [[A02 Som digital e produção sonora]]
+### 14/08 - [[A02 Som digital]]
 
 #### 05/08 - [[A01 Introdução à produção sonora]]
