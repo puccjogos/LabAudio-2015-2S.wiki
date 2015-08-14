@@ -2,6 +2,11 @@ Aula ministrada no dia 14/08/2015.
 
 ---
 
+Links sobre Oddworld e design de som
+
+- [OddWorld: Abe's Odyssee Speedrun](https://www.youtube.com/watch?v=Rlo8Cotvz_E)
+- [Terry interview](https://www.youtube.com/watch?v=23JgGAmCGVU)
+
 ## Som e suas propriedades
 
 **Som** é uma onda vibratória que se propaga por algum meio. Algumas de suas propriedades mais importantes estão listadas abaixo.
