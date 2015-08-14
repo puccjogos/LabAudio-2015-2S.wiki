@@ -8,7 +8,7 @@ Música (e som no geral), historicamente, são artes performáticas, presenciais
 
 ![Fonógrafo](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/fonoografo.jpg)
 
-As tecnologias de gravação e reprodução mudaram muito desde seu surgimento, mas mantém algumas semelhanças estruturais. Os sons que same de uma fonte emissora passam por um dispositivo de captação (um microfone) que transforma as vibrações do ar em impulsos elétricos. Esse impulcos são então codificados e armazenados em algum tipo de mídia, seja ela analógica, magnética ou digital.
+As tecnologias de gravação e reprodução mudaram muito desde seu surgimento, mas mantém algumas semelhanças estruturais. Os sons que same de uma fonte emissora passam por um dispositivo de captação (um microfone) que transforma as vibrações do ar em impulsos elétricos. Esse impulsos são então codificados e armazenados em algum tipo de mídia, seja ela analógica, magnética ou digital.
 
 **Produção sonora** é o conjunto de técnicas e práticas envolvidas nesse processo de registro de som, seja ele musical ou não. Ela envolve o uso de equipamentos especializados, criatividade em conseguir efeitos finais desejados, planejamento cuidadoso e colaboração com artistas.
 
