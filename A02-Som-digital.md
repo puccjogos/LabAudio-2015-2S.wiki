@@ -45,7 +45,7 @@ O som digital é uma forma de representar, armazenar, manipular e reproduzir sin
 
 **[Sampling](https://en.wikipedia.org/wiki/Sampling_(signal_processing)) / amostragem** é o processo que "fatia" um som em pequenas partes para medir a intensidade do sinal nauqele momento do tempo. Cada fatia representa uma pequena porção de tempo e taxas de amostragem são medidas em Hz, ou número de amostragens por segundo. O som de um CD tem amostragem de 44100 Hz.
 
-[Quantização](https://pt.wikipedia.org/wiki/Quantiza%C3%A7%C3%A3o) é o processo que aproxima o valor de uma amostragem para uma gama de valores reduzida. Significa estabelecer uma precisão máxima para o valor de cada amostragem e implica na simplificação do formato de onda do sinal original. Quanto menor esse valor, mais drásticas é a simplificação da onda.
+**[Quantização](https://pt.wikipedia.org/wiki/Quantiza%C3%A7%C3%A3o)** é o processo que aproxima o valor de uma amostragem para uma gama de valores reduzida. Significa estabelecer uma precisão máxima para o valor de cada amostragem e implica na simplificação do formato de onda do sinal original. Quanto menor esse valor, mais drásticas é a simplificação da onda.
 
 Som digital pode ser tanto fruto de um processo de gravação quanto de sintetização, no qual esse sinal digital é gerado diretamente por um equipamento. Abaixo está um diagrama representando as principais etapas dos processos de gravação e reprodução de som digital.
 
