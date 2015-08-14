@@ -16,3 +16,4 @@ Aqui estão os links para algumas das ferramentas que vamos utilizar ao longo da
 ### Geradores de SFX
 
 - [BFXR](http://www.bfxr.net/) -> Gerador de efeitos sonoros retrô para jogos. Tem uma versão online e para download no mesmo site.
+- [LabChirp](http://labbed.net/software.php?id=labchirp)
