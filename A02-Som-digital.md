@@ -24,9 +24,10 @@ A intensidade de um som está ligada à nossa percepção de a amplitude de sua 
 
 O timbre é nossa percepção das diferenças de fontes sonoras de cada som. Mesmo se um som tem a mesma intensidade e altura que outro som, o timbre nos permite diferenciar suas fontes. Por isso, uma mesma nota em um violino ou num teclado soam diferentes. Existem uma série de propriedades que diferenciam o timbre de uma fonte para outra, mas vamos focar em duas principais:
 
-- **Formato da onda** está relaccionado a como uma fonte faz o ar vibrar, ou seja, como essa pressão varia. Em um gráfico cartesiano, ess variação cria diferentes desenhos. Esse formato também está relacionado às *frequências harmônicas* de um som, ou seja, o conjunto de frequências simultâneas que compõem o som.
-- **Envelope sonoro**  
+- **Formato da onda** está relacionado a como uma fonte faz o ar vibrar, ou seja, como essa pressão varia. Em um gráfico cartesiano, ess variação cria diferentes desenhos. Esse formato também está relacionado às *frequências harmônicas* de um som, ou seja, o conjunto de frequências simultâneas que compõem o som.
+- **Envelope sonoro**  é a forma, definida por intensidades e tempos em momentos diferentes, com que o som se desenvolve. Tem quatro fatores principais: *ataque* (início da nota), *decaimento* (diminuição de intensidade após início), *sustentação* (como a nota se mantém) e *relaxamento* (a forma com que termina). A sua sigla é **ADSR** é bastante usada. Abaixo temos uma imagem de três envelopes de instrumentos diferentes (tabla, trompa e flauta).
 
+![](https://upload.wikimedia.org/wikipedia/commons/0/02/Formas_Onda.png)
 
 ## Som digital
 
