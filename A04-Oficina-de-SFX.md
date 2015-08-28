@@ -13,4 +13,4 @@ A atividade de hoje consiste na análise de vídeos de gameplay (na pasta *A04_V
 
 ![](http://www.rockpapershotgun.com/images/14/may/heavybullets.jpg)
 
-![](http://assets2.ignimgs.com/2015/05/29/pac-man256screenshot81432224125jpg-9b3334_765w.jpg)
+![](http://hothardware.com/ContentImages/NewsItem/34798/content/Pac-Man_256.jpg)
