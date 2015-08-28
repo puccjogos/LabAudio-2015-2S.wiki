@@ -10,3 +10,7 @@ A atividade de hoje consiste na análise de vídeos de gameplay (na pasta *A04_V
 4. Divisão de responsabilidades
 5. Criação de efeitos usando BFXR e Audacity
 6. Revisão dos sons e integração dos vídeos
+
+![](http://www.rockpapershotgun.com/images/14/may/heavybullets.jpg)
+
+![](http://assets2.ignimgs.com/2015/05/29/pac-man256screenshot81432224125jpg-9b3334_765w.jpg)
