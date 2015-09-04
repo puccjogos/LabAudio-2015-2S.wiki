@@ -4,6 +4,15 @@ Aula do dia 04/09/2015.
 
 Agora temos um conjunto de arquivos de som, criados expressamente para o uso em nosso jogo. Como fazemos para que esses efeitos estejam integraddos corretamente com os eventos do meu jogo? Essa etapa é a **implementação dos sons** no jogo.
 
+### Atividade: *Grotto*
+
+Vamos implementar sons num jogo 2D simples na Unity. Etapas da atividade:
+
+1. Listar sons (e arquivos) necessários
+2. Definir entradas e saídas dos sons
+3. Definir canais utilizados
+4. Disparar gatilhos adequados para cada som
+
 ### O básico na Unity
 
 A partir da versão 5.0 da Unity, o sistema de som da ferramenta mudou consideravelmente, facilitando bastante o tratamento e customização do som. 
