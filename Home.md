@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ## Aulas
 
-### 04/09 - Implementação de SFX na Unity
+### 04/09 - [[Implementação de SFX na Unity]]
 
 ##### 28/08 - [[A04 Oficina de SFX]]
 
