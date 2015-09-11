@@ -2,12 +2,9 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ## Aulas
 
-### 04/09 - [[Implementação de SFX na Unity]]
-
+### 11/09 - [[A06 Implementação de música e transições]]
+##### 04/09 - [[A05 Implementação de SFX na Unity]]
 ##### 28/08 - [[A04 Oficina de SFX]]
-
 ##### 21/08 - [[A03 Efeitos sonoros]]
-
 ##### 14/08 - [[A02 Som digital]]
-
 ##### 05/08 - [[A01 Introdução à produção sonora]]
