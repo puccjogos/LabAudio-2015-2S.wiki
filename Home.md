@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ## Aulas
 
-### 25/09 - [[A07 Síntese de áudio]]
+### 25/09 - [[A07 Programação de áudio]]
 
 ##### 11/09 - [[A06 Implementação de música e transições]]
 ##### 04/09 - [[A05 Implementação de SFX na Unity]]
