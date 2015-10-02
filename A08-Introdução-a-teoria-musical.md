@@ -56,4 +56,4 @@ Para quem quiser rever em mais detalhes os conceitos de teoria musical, existem 
 
 - [Descomplicando a música](http://www.descomplicandoamusica.com/)
 - [musictheory.net](https://www.musictheory.net/lessons)
-- [Apostila de teoria musical]()
+- [Apostila de teoria musical](https://github.com/puccjogos/LabAudio-2015-2S/raw/master/Docs/apostila%20de%20teoria%20musical.pdf)
