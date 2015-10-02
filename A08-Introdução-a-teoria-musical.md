@@ -21,7 +21,11 @@ O `C` do meio é também chamado de `C4`, por ser a quarta nota dó em um piano 
 
 Numa partitura, representamos tanto os sons que estão sendo executados quanto as pausas. O sistema de representação usa símbolos específicos para cada um deles.
 
+##### Notas
+
 ![Durações de notas](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/duracoes.jpg)
+
+##### Pausas
 
 ![Durações de pausas](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/pausas.jpg)
 
