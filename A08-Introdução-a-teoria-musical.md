@@ -1,3 +1,5 @@
+Para realizar experimentos ao longo dessa aula, vamos utilizar o programa Bosca Ceoil, em sua versão online [disponível aqui](http://online.boscaceoil.net/).
+
 ### Notas e sua representação
 
 Notas são a representação de um som. Elas representam variações em sua altura, intensidade e duração. Vamos começar falando da altura das notas, que é o sentido mais comum a que nos referimos a elas. Todos conhecem a sequência de básica de notas:
