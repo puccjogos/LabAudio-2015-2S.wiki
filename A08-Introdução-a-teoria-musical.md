@@ -50,7 +50,7 @@ Cada posição da escala tem um intervalo em relação à tônica (a primeira no
 
 Acordes são conjuntos de notas tocadas ao mesmo tempo, ou seja, em harmonia. Alguns acordes são particularmente importantes, devido às possibilidades que geram e seu uso na música ocidental. Alguns acordes bastante utilizados são:
 
-- Acordes **maiores*8: combinam uma tônica, uma terça maior e uma quinta justa.
+- Acordes **maiores**: combinam uma tônica, uma terça maior e uma quinta justa.
 - Acordes **menores**: combinam uma tônica, uma terça menor e uma quinta justa.
 
 ## Referências
