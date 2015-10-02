@@ -19,6 +19,9 @@ O `C` do meio é também chamado de `C4`, por ser a quarta nota dó em um piano 
 
 ### Durações e pausas
 
+O tempo na música é representado por um andamento, ou seja uma representação de quantas batidas, ou medidas, acontecem por minuto (ex. 120 BPM). Esse andamento pode valer para a música como um todo ou para partes dela. 
+
+Outro elemento importante da representação musical é a ideia do **compasso**. É um conjunto de notas que compõe um certo tempo, uma medida básica em torno da qual se organiza o desenrolar da música. Cada compasso tem uma fórmula que representa quantas notas cabem nesse compasso (ex. `4/4`, `3/4`).
 Numa partitura, representamos tanto os sons que estão sendo executados quanto as pausas. O sistema de representação usa símbolos específicos para cada um deles.
 
 ##### Notas
