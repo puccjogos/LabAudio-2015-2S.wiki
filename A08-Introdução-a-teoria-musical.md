@@ -9,11 +9,11 @@ C  - D  - E  - F  - G   - A  - B  - C
 
 A diferença de altura entre as notas é medida em tons e semitons (1 tom = 2 semitons). As notas básicas podem ser acrescentadas de acidentes, indicando alterações de um *semitom* em sua altura. Os acidentes são o sustenido (um semitom mais agudo) e o bemol (um semitom mais grave).
 
-![Notas no piano]
+![Notas no piano](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/notas-no-piano.png)
 
 Para isso, usamos uma combinação de pautas, onde espaços e linhas representam diferentes alturas para as notas. As claves nos indicam referências de notas específicas.
 
-![Pauta]()
+![Pauta](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/pauta.png)
 
 O `C` do meio é também chamado de `C4`, por ser a quarta nota dó em um piano tradicional. Em MIDI, essa nota é representada pelo número 60.
 
@@ -21,9 +21,9 @@ O `C` do meio é também chamado de `C4`, por ser a quarta nota dó em um piano 
 
 Numa partitura, representamos tanto os sons que estão sendo executados quanto as pausas. O sistema de representação usa símbolos específicos para cada um deles.
 
-![DuraçÕes de notas]()
+![Durações de notas](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/duracoes.jpg)
 
-!Durações de pausas]()
+!Durações de pausas](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/pausas.jpg)
 
 ### O que são escalas?
 
