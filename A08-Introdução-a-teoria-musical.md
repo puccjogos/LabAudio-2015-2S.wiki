@@ -23,7 +23,7 @@ Numa partitura, representamos tanto os sons que estão sendo executados quanto a
 
 ![Durações de notas](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/duracoes.jpg)
 
-!Durações de pausas](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/pausas.jpg)
+![Durações de pausas](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/pausas.jpg)
 
 ### O que são escalas?
 
