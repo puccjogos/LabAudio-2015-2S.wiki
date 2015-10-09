@@ -6,9 +6,11 @@ Na aula de hoje, vamos relembrar e afirmar alguns conceitos apresentados na aula
 
 ### Harmonia funcional
 
-#### Função tônica
-#### Função subdominante
-#### Função dominante
+> - **Função tônica**: transmite uma sensação de repouso, estabilidade e finalização. Promove a ideia de conclusão.
+>- **Função dominante**: transmite uma sensação de instabilidade e tensão. Promove a ideia de preparação para a tônica.
+>- **Função subdominante**: é o meio termo entre as duas funções anteriores. Pode-se dizer que gera uma sensação de preparação, mas com menor intensidade, podendo migrar tanto para a função dominante (intensificando a tensão) quanto para a tônica (repousando).
+
+[*Fonte aqui.*](http://www.descomplicandoamusica.com/harmonia-funcional/)
 
 ### Partituras em ação
 
