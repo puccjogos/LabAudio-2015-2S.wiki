@@ -35,3 +35,8 @@ Na aula de hoje, vamos relembrar e afirmar alguns conceitos apresentados na aula
 
 - [Oficina com Rich Vreeland](https://www.youtube.com/watch?v=PH04VJ8jxvo)
 - [Trilha sonora de *It Follows*](https://youtu.be/DS_-3pop7EQ?t=647)
+
+## Referências
+
+- [Campo harmônico maior e menor](http://www.descomplicandoamusica.com/campo-harmonico/)
+- [Harmonia funcional](http://www.descomplicandoamusica.com/harmonia-funcional/)
