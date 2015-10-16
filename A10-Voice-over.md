@@ -23,7 +23,7 @@ Além desses dois tipos básicos, temos os padrões de captação de cada microf
 
 Um roteiro para voice-over é diferente de roteiros para filmes. As informações mais importantes seriam o nome do arquivo da gravação, o texto e os takes (onde você marca qual que está melhor). Esse roteiro é essencial para a organização do processo e também para a posterior integração com o jogo e qualquer localização necessária.
 
-![Exemplo de script de voice-over]()
+![Exemplo de script de voice-over](https://raw.githubusercontent.com/puccjogos/LabAudio-2015-2S/master/Docs/IMGS/script_vo.png)
 
 Durante a gravação é importante garantir que os arquivos estão sendo nomeados corretamente, que o script está sendo seguido e que o ambiente onde a gravação está sendo realizada tem uma boa acústica e silêncio. Vale ressaltar a importância de consistência diegética, ou seja, que a voz de um ator esteja coerente com a narrativa e o ambiente em que ele se insere. Para conseguir isso, é uma boa ideia gravar com o mesmo equipamento e configurações todas as vozes de um personagem.
 
