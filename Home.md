@@ -2,7 +2,7 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ## Aulas
 
-### 16/10 - [[A10 Diálogo e voice-over]]
+### 16/10 - [[A10 Voice over]]
 ##### 09/10 - [[A09 Teoria e apreciação musical]]
 ##### 02/10 - [[A08 Introdução a teoria musical]]
 ##### 25/09 - A07 Programação e síntese
