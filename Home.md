@@ -2,7 +2,8 @@ Aqui você encontra os conteúdos teóricos e referências da disciplina de **La
 
 ## Aulas
 
-### 23/10 - [[A11 Introdução a mixagem]]
+### 06/11 - A12 Mixagem na Unity
+##### 23/10 - [[A11 Introdução a mixagem]]
 ##### 16/10 - [[A10 Voice over]]
 ##### 09/10 - [[A09 Teoria e apreciação musical]]
 ##### 02/10 - [[A08 Introdução a teoria musical]]
